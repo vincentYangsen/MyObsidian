@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "New/三個重點.md",
+                "file": "Dairy/2026-11-29.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "三個重點"
+              "title": "2026-11-29"
             }
           }
         ],
@@ -112,7 +112,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "檔案瀏覽器"
@@ -243,13 +245,13 @@
   },
   "active": "114c5022078c4cea",
   "lastOpenFiles": [
+    "New/三個重點.md",
     "New/未命名 1.base",
     "Dairy/2026-07-07.md",
     "Dairy/2026-05-23.md",
     "Dairy/2026-04-23.md",
     "Dairy/2026-05-20.md",
     "map/八字基礎.md",
-    "New/三個重點.md",
     "New/如何捕捉腦中的靈感.md",
     "New/為什麼你努力存錢卻依然焦慮？一個深刻的洞察，比存到一百萬還重要.md",
     "New/看鏡頭.md",
